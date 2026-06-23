@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Auto Premium luxury car dealership in Morocco featuring Volkswagen, Skoda, Renault, Audi, BMW, and Mercedes-Benz vehicles.">
+  <title>Auto Premium | Luxury Car Dealership</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" aria-label="Loading Auto Premium">
+    <div class="loader-mark">
+      <span>AP</span>
+      <i class="fa-solid fa-gauge-high"></i>
+    </div>
+  </div>
+
+  <header class="site-header" id="home">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="logo" href="#home" aria-label="Auto Premium home">
+        <span class="logo-icon">AP</span>
+        <span>Auto Premium</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#cars">Cars</a></li>
+        <li><a href="#brands">Brands</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Auto Premium hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Morocco's premium multi-brand showroom</p>
+        <h1>Find Your Dream Car Today</h1>
+        <p>Discover Volkswagen, Skoda, Renault and more.</p>
+        <a class="btn btn-primary" href="#cars">
+          <span>Browse Cars</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div>
+          <strong>12</strong>
+          <span>Featured Models</span>
+        </div>
+        <div>
+          <strong>6</strong>
+          <span>Premium Brands</span>
+        </div>
+        <div>
+          <strong>24/7</strong>
+          <span>WhatsApp Support</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-band" aria-label="Dealership highlights">
+      <div class="intro-item reveal">
+        <i class="fa-solid fa-certificate"></i>
+        <div>
+          <h2>Curated Selection</h2>
+          <p>Prestige sedans, SUVs, and city cars chosen for comfort, technology, and road presence.</p>
+        </div>
+      </div>
+      <div class="intro-item reveal">
+        <i class="fa-solid fa-key"></i>
+        <div>
+          <h2>Ready To Drive</h2>
+          <p>Every vehicle is presented with clear details, responsive contact options, and premium support.</p>
+        </div>
+      </div>
+      <div class="intro-item reveal">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div>
+          <h2>Trusted Service</h2>
+          <p>Speak directly with Auto Premium for availability, inspection, and purchase guidance in Morocco.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cars-section" id="cars">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Featured Cars</p>
+        <h2>Premium Vehicles In Stock</h2>
+        <p>Explore our refined collection across Volkswagen, Skoda, Renault, Audi, BMW, and Mercedes-Benz.</p>
+      </div>
+
+      <div class="cars-grid">
+        <article class="car-card reveal" data-brand="Volkswagen" data-name="Touareg" data-year="2024" data-description="A confident luxury SUV with executive comfort, powerful performance, and advanced driving technology.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&q=85" alt="Volkswagen Touareg luxury SUV">
+            <span>Volkswagen</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Touareg</h3>
+              <span>2024</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Touareg price">620,000 MAD</p>
+            <p>A confident luxury SUV with executive comfort, powerful performance, and advanced driving technology.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Volkswagen" data-name="Golf GTD" data-year="2023" data-description="Sporty diesel performance with sharp handling, premium cabin finishes, and everyday efficiency.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1200&q=85" alt="Volkswagen Golf GTD hatchback">
+            <span>Volkswagen</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Golf GTD</h3>
+              <span>2023</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Golf GTD price">360,000 MAD</p>
+            <p>Sporty diesel performance with sharp handling, premium cabin finishes, and everyday efficiency.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Volkswagen" data-name="Passat" data-year="2022" data-description="Elegant business-class sedan with spacious comfort, refined ride quality, and practical technology.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Volkswagen Passat sedan">
+            <span>Volkswagen</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Passat</h3>
+              <span>2022</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Passat price">295,000 MAD</p>
+            <p>Elegant business-class sedan with spacious comfort, refined ride quality, and practical technology.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Skoda" data-name="Kodiaq" data-year="2024" data-description="A premium family SUV with generous space, confident presence, and intelligent all-road capability.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85" alt="Skoda Kodiaq SUV">
+            <span>Skoda</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Kodiaq</h3>
+              <span>2024</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Kodiaq price">410,000 MAD</p>
+            <p>A premium family SUV with generous space, confident presence, and intelligent all-road capability.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Skoda" data-name="Octavia" data-year="2023" data-description="A smart, stylish sedan balancing efficient performance, modern features, and outstanding cabin space.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1535732820275-9ffd998cac22?auto=format&fit=crop&w=1200&q=85" alt="Skoda Octavia sedan">
+            <span>Skoda</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Octavia</h3>
+              <span>2023</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Octavia price">270,000 MAD</p>
+            <p>A smart, stylish sedan balancing efficient performance, modern features, and outstanding cabin space.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Skoda" data-name="Superb" data-year="2022" data-description="Executive elegance with a serene cabin, generous legroom, and polished long-distance comfort.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=85" alt="Skoda Superb executive sedan">
+            <span>Skoda</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Superb</h3>
+              <span>2022</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Superb price">325,000 MAD</p>
+            <p>Executive elegance with a serene cabin, generous legroom, and polished long-distance comfort.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Renault" data-name="Clio" data-year="2024" data-description="Compact, agile, and stylish with modern safety, city-friendly efficiency, and premium details.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1200&q=85" alt="Renault Clio compact car">
+            <span>Renault</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Clio</h3>
+              <span>2024</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Clio price">185,000 MAD</p>
+            <p>Compact, agile, and stylish with modern safety, city-friendly efficiency, and premium details.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Renault" data-name="Megane" data-year="2023" data-description="A sleek hatchback with confident road manners, advanced multimedia, and a refined driver-focused feel.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=85" alt="Renault Megane hatchback">
+            <span>Renault</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Megane</h3>
+              <span>2023</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Megane price">235,000 MAD</p>
+            <p>A sleek hatchback with confident road manners, advanced multimedia, and a refined driver-focused feel.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Renault" data-name="Arkana" data-year="2024" data-description="Coupe-inspired SUV styling with elevated practicality, efficient performance, and a premium stance.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=85" alt="Renault Arkana coupe SUV">
+            <span>Renault</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Arkana</h3>
+              <span>2024</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Arkana price">310,000 MAD</p>
+            <p>Coupe-inspired SUV styling with elevated practicality, efficient performance, and a premium stance.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Audi" data-name="A4" data-year="2023" data-description="A precision-built premium sedan with quattro-inspired confidence, digital refinement, and understated luxury.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=85" alt="Audi A4 premium sedan">
+            <span>Audi</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>A4</h3>
+              <span>2023</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Audi A4 price">390,000 MAD</p>
+            <p>A precision-built premium sedan with quattro-inspired confidence, digital refinement, and understated luxury.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="BMW" data-name="X5" data-year="2024" data-description="Athletic luxury SUV power, commanding presence, advanced comfort, and a richly appointed interior.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=85" alt="BMW X5 luxury SUV">
+            <span>BMW</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>X5</h3>
+              <span>2024</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable BMW X5 price">790,000 MAD</p>
+            <p>Athletic luxury SUV power, commanding presence, advanced comfort, and a richly appointed interior.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card reveal" data-brand="Mercedes-Benz" data-name="C-Class" data-year="2023" data-description="A sophisticated executive sedan with flowing design, premium technology, and refined Mercedes-Benz comfort.">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=85" alt="Mercedes-Benz C-Class sedan">
+            <span>Mercedes-Benz</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>C-Class</h3>
+              <span>2023</span>
+            </div>
+            <p class="price" contenteditable="true" aria-label="Editable Mercedes-Benz C-Class price">540,000 MAD</p>
+            <p>A sophisticated executive sedan with flowing design, premium technology, and refined Mercedes-Benz comfort.</p>
+            <div class="card-actions">
+              <button class="btn btn-dark details-btn" type="button">View Details</button>
+              <a class="btn btn-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Contact on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section brands-section" id="brands">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Main Brands</p>
+        <h2>Authorized Multi-Brand Experience</h2>
+        <p>Premium European design, technology, and performance represented in one modern destination.</p>
+      </div>
+
+      <div class="brand-grid">
+        <article class="brand-card reveal">
+          <img src="https://cdn.simpleicons.org/volkswagen/ffffff" alt="Volkswagen logo">
+          <span>Volkswagen</span>
+        </article>
+        <article class="brand-card reveal">
+          <img src="https://cdn.simpleicons.org/skoda/ffffff" alt="Skoda logo">
+          <span>Skoda</span>
+        </article>
+        <article class="brand-card reveal">
+          <img src="https://cdn.simpleicons.org/renault/ffffff" alt="Renault logo">
+          <span>Renault</span>
+        </article>
+        <article class="brand-card reveal">
+          <img src="https://cdn.simpleicons.org/audi/ffffff" alt="Audi logo">
+          <span>Audi</span>
+        </article>
+        <article class="brand-card reveal">
+          <img src="https://cdn.simpleicons.org/bmw/ffffff" alt="BMW logo">
+          <span>BMW</span>
+        </article>
+        <article class="brand-card reveal">
+          <img src="https://cdn.simpleicons.org/mercedes/ffffff" alt="Mercedes-Benz logo">
+          <span>Mercedes-Benz</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Reserve Your Next Premium Vehicle</h2>
+          <p>Connect with Auto Premium for vehicle availability, pricing, inspection, and delivery details in Morocco.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="tel:+212723716659">
+              <i class="fa-solid fa-phone"></i>
+              <span>Call Now</span>
+            </a>
+            <a class="btn btn-outline" href="mailto:contact@autopremium.com">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email Us</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-panel reveal">
+          <div class="contact-row">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span>Phone</span>
+              <a href="tel:+212723716659">+212723716659</a>
+            </div>
+          </div>
+          <div class="contact-row">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span>Email</span>
+              <a href="mailto:contact@autopremium.com">contact@autopremium.com</a>
+            </div>
+          </div>
+          <div class="contact-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span>Location</span>
+              <p>Morocco</p>
+            </div>
+          </div>
+          <a class="btn btn-whatsapp full-width" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Contact on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#home">
+          <span class="logo-icon">AP</span>
+          <span>Auto Premium</span>
+        </a>
+        <p>Luxury European cars, professional service, and direct support in Morocco.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="#brands">Brands</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/212723716659" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Auto Premium. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener" aria-label="Contact Auto Premium on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <div class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close details" data-close-modal>
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img class="modal-image" src="" alt="">
+      <div class="modal-content">
+        <p class="modal-brand"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-meta"></p>
+        <p class="modal-price"></p>
+        <p class="modal-description"></p>
+        <a class="btn btn-whatsapp full-width" href="https://wa.me/212723716659?text=Hello%20I%20am%20interested%20in%20this%20vehicle" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Contact on WhatsApp</span>
+        </a>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
